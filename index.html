@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thenmozhi MV | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #2563eb;
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text: #1e293b;
+    --text-muted: #64748b;
+    --nav-bg: rgba(255, 255, 255, 0.95);
+    --border: #e2e8f0;
+}
+
+[data-theme="dark"] {
+    --bg: #0f172a;
+    --card-bg: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --nav-bg: rgba(15, 23, 42, 0.95);
+    --border: #334155;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: var(--nav-bg);
+    backdrop-filter: blur(10px);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* HERO */
+header {
+    height: 55vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #1e293b;
+    color: white;
+    padding: 2rem 5%;
+    border-bottom: 4px solid var(--primary);
+    margin-top: 80px;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* CONTACT INFO */
+.contact-info {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.contact-info span {
+    display: block;
+    margin-top: 4px;
+}
+
+/* SOCIAL */
+.social-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.badge {
+    padding: 0.5rem 1.1rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.badge:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+/* CONTENT */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 2rem;
+}
+
+section {
+    padding-top: 4rem;
+    margin-bottom: 3rem;
+}
+
+h2 {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary);
+    border-left: 4px solid var(--primary);
+    padding-left: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.8rem;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#internships">Internships</a>
+        <a href="#projects">Projects</a>
+    </div>
+</nav>
+
+<header id="home">
+    <h1>THENMOZHI MV</h1>
+    <p>Software Developer | B.Tech Information Technology | CGPA: 8.5</p>
+
+    <div class="contact-info">
+        <span>📍 Tiruvallur</span>
+        <span>📱 8489556817</span>
+        <span>📧 mvthenmozhi2005@gmail.com</span>
+    </div>
+
+    <div class="social-row">
+        <a href="https://leetcode.com/u/QC2cnKshFz/" target="_blank" class="badge">LeetCode</a>
+        <a href="https://www.hackerrank.com/profile/mvthenmozhi2005" target="_blank" class="badge">HackerRank</a>
+        <a href="https://www.linkedin.com/in/thenmozhi-vasu-3268442a3" target="_blank" class="badge">LinkedIn</a>
+    </div>
+</header>
+
+<div class="container">
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<div class="grid">
+<div class="card">
+<strong>Programming:</strong> Java, Python, C, C++
+</div>
+<div class="card">
+<strong>Database & Web:</strong> SQL, MySQL, HTML, CSS, JavaScript
+</div>
+<div class="card">
+<strong>Soft Skills:</strong> Communication, Team Work, Analytical Skills, Quick Learner
+</div>
+</div>
+</section>
+
+<section id="internships">
+<h2>Internships</h2>
+<div class="grid">
+<div class="card">
+<strong>Apollo Training Institute</strong><br>
+Hands-on coding in Java, Python, C++.
+</div>
+<div class="card">
+<strong>Infomatronics Project Services</strong><br>
+Full-Stack Development training.
+</div>
+<div class="card">
+<strong>Askan Technologies</strong><br>
+Worked on HTML, CSS, JavaScript projects.
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card">
+<strong>Green AI – Waste Management</strong><br>
+Machine Learning model for circular economy solutions.
+</div>
+<div class="card">
+<strong>Movie Ticket Booking App</strong><br>
+Full-stack web application with user login and booking system.
+</div>
+</div>
+</section>
+
+</div>
+
+<footer>
+© 2026 Thenmozhi MV | All Rights Reserved
+</footer>
+
+</body>
+</html>
